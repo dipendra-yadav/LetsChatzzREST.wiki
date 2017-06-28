@@ -1,3 +1,6 @@
 * I started with spring4+Hibernate4+Maven3.x web-app up n running
-* Then moved to create Test cases for moudule like User,Blogs,Chats
-*  
+
+* Trying to get Application Context to fetech Beans and then written Test cases using Junit4
+  for modules like User,Blogs,Chats
+
+*  Written RestControllers(RESTFUL services) and tested using REST client(POSTMAN)
