@@ -4,3 +4,4 @@
   for modules like User,Blogs,Chats
 
 *  Written RestControllers(RESTFUL services) and tested using REST client(POSTMAN)
+  *  Created a REST client(Angular)/By making a Dynamic Java web application 
